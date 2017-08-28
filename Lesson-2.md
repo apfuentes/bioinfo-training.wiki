@@ -1,4 +1,4 @@
-#### Lesson 2. Know what tools are helpful for text processing
+#### Lesson 2. Know what tools are useful for text processing
 In genomics we usually need to transform and extract specific information from large text datafiles. Thus it is extremely useful to know which computational tools are dedicated to text processing using the Command line. Some of the most common programs for this purpose are `grep/fgrep`, `AWK` and `sed`.
 
 Take a look at the links shown below in order to get familiarized with the functions and capabilities of these programs:
