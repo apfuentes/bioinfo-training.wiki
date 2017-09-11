@@ -2,7 +2,7 @@
 <!-- MDTOC maxdepth:6 firsth1:0 numbering:0 flatten:1 bullets:0 updateOnSave:1 -->
 
 [1. Quality control of raw data](#1-quality-control-of-raw-data)   
-[1.1 Convert raw genotypes into PLINK format (ped and map files)](#11-convert-raw-genotypes-into-plink-format-ped-and-map-files)   
+[1.1 Convert raw genotypes into PLINK format (ped and map files)](#1.1-convert-raw-genotypes-into-plink-format-ped-and-map-files)   
 [1.2 Obtaining missing rate statistics](#12-obtaining-missing-rate-statistics)   
 [1.3    Remove loci with more than 10% missing rate using PLINK](#13-remove-loci-with-more-than-10%-missing-rate-using-plink)   
 [2. Plot SNP genotypes using R](#2-plot-snp-genotypes-using-r)   
