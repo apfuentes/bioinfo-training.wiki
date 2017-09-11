@@ -4,15 +4,15 @@
 [1. Quality control of raw data](#1-quality-control-of-raw-data)   
 &emsp;&emsp;[1 1 Convert raw genotypes into PLINK format (ped and map files)](#1-1-convert-raw-genotypes-into-plink-format-ped-and-map-files)   
 &emsp;&emsp;[1 2 Obtaining missing rate statistics](#1-2-obtaining-missing-rate-statistics)   
-&emsp;&emsp;[1 3    Remove loci with more than 10% missing rate using PLINK](#1-3-remove-loci-with-more-than-10%-missing-rate-using-plink)   
+&emsp;&emsp;[1 3 Remove loci with more than 10% missing rate using PLINK](#1-3-remove-loci-with-more-than-10%-missing-rate-using-plink)   
 [2. Plot SNP genotypes using R](#2-plot-snp-genotypes-using-r)   
-&emsp;&emsp;[2 1    Transform final SNP dataset from PLINK to VCF format using PGDSpider](#2-1-transform-final-snp-dataset-from-plink-to-vcf-format-using-pgdspider)   
-&emsp;&emsp;[2 2    Create separate VCF files for each SNP category for all populations](#2-2-create-separate-vcf-files-for-each-snp-category-for-all-populations)   
-&emsp;&emsp;[2 3    Phase the SNP genotypes of each VCF file (one per SNP category) using BEAGLE](#2-3-phase-the-snp-genotypes-of-each-vcf-file-one-per-snp-category-using-beagle)   
-&emsp;&emsp;[2 4    Recode and extract phased genotypes from VCF files into 0,1,2 format](#2-4-recode-and-extract-phased-genotypes-from-vcf-files-into-012-format)   
-&emsp;&emsp;[2 5    Create input TXT files for R to make plots for each scaffold for each SNP category](#2-5-create-input-txt-files-for-r-to-make-plots-for-each-scaffold-for-each-snp-category)   
-&emsp;&emsp;[2 6    Make a plot for each scaffold and SNP category using R](#2-6-make-a-plot-for-each-scaffold-and-snp-category-using-r)   
-&emsp;&emsp;[2 7    Make a summary image using Microsoft Power Point](#2-7-make-a-summary-image-using-microsoft-power-point)   
+&emsp;&emsp;[2 1 Transform final SNP dataset from PLINK to VCF format using PGDSpider](#2-1-transform-final-snp-dataset-from-plink-to-vcf-format-using-pgdspider)   
+&emsp;&emsp;[2 2 Create separate VCF files for each SNP category for all populations](#2-2-create-separate-vcf-files-for-each-snp-category-for-all-populations)   
+&emsp;&emsp;[2 3 Phase the SNP genotypes of each VCF file (one per SNP category) using BEAGLE](#2-3-phase-the-snp-genotypes-of-each-vcf-file-one-per-snp-category-using-beagle)   
+&emsp;&emsp;[2 4 Recode and extract phased genotypes from VCF files into 0,1,2 format](#2-4-recode-and-extract-phased-genotypes-from-vcf-files-into-012-format)   
+&emsp;&emsp;[2 5 Create input TXT files for R to make plots for each scaffold for each SNP category](#2-5-create-input-txt-files-for-r-to-make-plots-for-each-scaffold-for-each-snp-category)   
+&emsp;&emsp;[2 6 Make a plot for each scaffold and SNP category using R](#2-6-make-a-plot-for-each-scaffold-and-snp-category-using-r)   
+&emsp;&emsp;[2 7 Make a summary image using Microsoft Power Point](#2-7-make-a-summary-image-using-microsoft-power-point)   
 &emsp;&emsp;[2 8 Final comments and recommendations](#2-8-final-comments-and-recommendations)   
 
 <!-- /MDTOC -->
@@ -196,7 +196,7 @@ mv all_SNPs.377ind.ped.txt all_SNPs.377ind.ped
 ```
 <br>
 
-#### 1 3	Remove loci with more than 10% missing rate using PLINK
+#### 1 3 Remove loci with more than 10% missing rate using PLINK
 
 PLINK has a function called `--geno` that removes loci from a dataset based on a cut-off value for missing rate. This is the command I used to remove loci with missing rate above 0.1 (10%) using PLINK:
 ```
@@ -221,7 +221,7 @@ mv all_SNPs.377ind.filtered.map 108.SNPs.377ind.map
 <br><br>
 
 ## 2. Plot SNP genotypes using R
-#### 2 1	Transform final SNP dataset from PLINK to VCF format using PGDSpider
+#### 2 1 Transform final SNP dataset from PLINK to VCF format using PGDSpider
 
 In order to make a plot to visualize the distribution of SNP genotypes across populations and samples, we first need to "phase" them using the program [BEAGLE](https://github.com/beagle-dev/beagle-lib) (documentation [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3243739/)) (more on "phasing" in step 2.3). BEAGLE version 4.0 (and later) requires input files in [VCF format](https://samtools.github.io/hts-specs/VCFv4.2.pdf) (VCF version 4.2 or later) (more about the VCF format can be found [here](https://gatkforums.broadinstitute.org/gatk/discussion/1268/what-is-a-vcf-and-how-should-i-interpret-it)). Therefore, the final SNP dataset obtained in step 1.3 with PLINK needs to be transformed into a VCF file format. For this, you can use the software package [PGDSpider](http://www.cmpg.unibe.ch/software/PGDSpider/). You need to have the PED and MAP files obtained with PLINK within the same directory as well as a SPID file that you can create using the GUI of the program.
 ```
@@ -241,7 +241,7 @@ sh ./PGDSpider2.sh
 
 <br>
 
-#### 2 2	Create separate VCF files for each SNP category for all populations
+#### 2 2 Create separate VCF files for each SNP category for all populations
 
 Use the software package [VCFtools](https://vcftools.github.io/index.html), function `--snps <filename>`, to create separate VCF files for each SNP category (*Shared W-E, Unique E, Unique CA, Unique FB*) from the original VCF file (obtained in step 2.1). These SNP categories are explained in the original paper by [Lamichhaney *et al.* 2017](http://www.pnas.org/content/114/17/E3452.full).
 
@@ -387,7 +387,7 @@ The resulting VCF files for each category had this number of SNPs remaining:
 
 <br>
 
-#### 2 3	Phase the SNP genotypes of each VCF file (one per SNP category) using BEAGLE
+#### 2 3 Phase the SNP genotypes of each VCF file (one per SNP category) using BEAGLE
 
 [BEAGLE](https://faculty.washington.edu/browning/beagle/beagle.html) is a software package that performs genotype calling, genotype phasing, imputation of ungenotyped markers, and identity-by-descent segment detection. In general, phasing is the process of determining the parental source of a SNP's alleles (the As, Cs, Ts and Gs). A simpler way to put it, it is the process of trying to determine which allele came from the mother, and which came from the father. The benefit of phasing is being able to identify which ancestor a segment was inherited from (http://isogg.org/wiki/Phasing).
 
@@ -417,7 +417,7 @@ BEAGLE will produce a compressed `*.gz` file with the name you indicated in the 
 
 <br>
 
-#### 2 4	Recode and extract phased genotypes from VCF files into 0,1,2 format
+#### 2 4 Recode and extract phased genotypes from VCF files into 0,1,2 format
 
 To make the plots in R we need to recode the genotype format of the VCF files. For this use VCFtools, function `–012`. This option outputs the genotypes as a large matrix.
 
@@ -450,7 +450,7 @@ plink --file X --recode12 --tab --out Y
 
 <br>
 
-#### 2 5	Create input TXT files for R to make plots for each scaffold for each SNP category
+#### 2 5 Create input TXT files for R to make plots for each scaffold for each SNP category
 
 For each SNP category (0,1,2 format file), create separate TXT files for each scaffold (scaffold= SNPs in the same “chromosome” in the VCF file). For this, open each of the 0,1,2 files separately in Microsoft Excel. In each file, insert 4 new rows between populations, fill the cells with “3”, and insert one new column between scaffolds. You can later assign color "white" to these cells filled with "3s" in R to facilitate visualization. Write the correspondent scaffold number for each SNP group somewhere at the beginning of the file. This Microsoft Excel file looks like this:
 
@@ -473,7 +473,7 @@ Repeat these steps for the remaining scaffolds (changing the file name according
 
 <br>
 
-#### 2 6	Make a plot for each scaffold and SNP category using R
+#### 2 6 Make a plot for each scaffold and SNP category using R
 
 Use the TXT files created in step 2.5 as input to create a plot of the genotypes in R. I chose color-blind friendly colors. The color-genotype equivalences are:
 
@@ -548,7 +548,7 @@ More ideas to make nicer heatmaps can be found [here](http://www2.warwick.ac.uk/
 
 <br>
 
-#### 2 7	Make a summary image using Microsoft Power Point
+#### 2 7 Make a summary image using Microsoft Power Point
 
 In a Power point, insert the plots of the scaffolds in each SNP category. I arranged them by geographical order from North to South (in the West) and South to North (in the East), and according to spawning time. Select all the images, right click and choose “Group”, then "Save as Image" (in PNG format).
 
