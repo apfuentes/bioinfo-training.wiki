@@ -1,3 +1,9 @@
+# Analysis of SNP genotype data obtained with Agena (Sequenom) platform
+
+> Written by Angela P. Fuentes-Pardo with input of S. Lamichhaney
+
+> Last update: September 11, 2017
+
 # Table of content
 <!-- MDTOC maxdepth:6 firsth1:0 numbering:0 flatten:0 bullets:0 updateOnSave:1 -->
 
@@ -62,7 +68,7 @@ cat all_SNPs_input.csv | tr ',' ' ' > all_SNPs_input.txt
 
 -	Open a Terminal window, open `nano` editor, copy (`Ctrl+C`) and paste (`Ctrl+V`) the list of numbers from Microsoft Excel to Nano, and save the file as `list.file`. This file should look like this:
 
-![Pic1](~/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/Picture1.png)
+![Pic1](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/Picture1.png)
 
 <br>
 
@@ -454,11 +460,11 @@ plink --file X --recode12 --tab --out Y
 
 For each SNP category (0,1,2 format file), create separate TXT files for each scaffold (scaffold= SNPs in the same “chromosome” in the VCF file). For this, open each of the 0,1,2 files separately in Microsoft Excel. In each file, insert 4 new rows between populations, fill the cells with “3”, and insert one new column between scaffolds. You can later assign color "white" to these cells filled with "3s" in R to facilitate visualization. Write the correspondent scaffold number for each SNP group somewhere at the beginning of the file. This Microsoft Excel file looks like this:
 
-![excel1](/home/angela/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/excel1.png)
+![excel1](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/excel1.png)
 
 In Microsoft Excel, select and copy the genotypes of each scaffold for all populations:
 
-![excel2](/home/angela/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/excel2.png)
+![excel2](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/excel2.png)
 
 Open a Terminal window. Create a new TXT file in `nano` editor with the command:
 
@@ -467,7 +473,7 @@ nano <filename>.txt
 ```
 Paste the genotypes of one scaffold for all populations in the `nano` editor (make sure no extra spaces are added at the end of the file, if so, delete them) and save them. The resulting file looks like this:
 
-![pic4](/home/angela/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/Picture4.png)
+![pic4](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/Picture4.png)
 
 Repeat these steps for the remaining scaffolds (changing the file name accordingly) and for the other SNP category files.
 
@@ -554,7 +560,7 @@ In a Power point, insert the plots of the scaffolds in each SNP category. I arra
 
 For example, this is the summary image for shared SNPs:
 
-![Pic5](/home/angela/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/Picture5.png)
+![Pic5](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/Picture5.png)
 
 <br>
 
@@ -563,10 +569,10 @@ For example, this is the summary image for shared SNPs:
 Since you have to handle multiple files, I would recommend to create separate folders for each step, which allows you to keep track of file versions and groups of data. For example:
 
 
-![Pic6](/home/angela/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/Picture6.png)
+![Pic6](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/Picture6.png)
 
-![Pic7](/home/angela/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/Picture7.png)
+![Pic7](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/Picture7.png)
 
-![Pic8](/home/angela/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/Picture8.png)
+![Pic8](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/Picture8.png)
 
-![Pic9](/home/angela/Dropbox/1B_SIDE_projects/NSERC_2017-2019_herring/pics_md/Picture9.png)
+![Pic9](https://github.com/apfuentes/bioinfo-training/tree/master/pics_md/Picture9.png)
