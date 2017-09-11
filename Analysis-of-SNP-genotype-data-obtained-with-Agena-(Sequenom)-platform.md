@@ -3,16 +3,17 @@
 
 [1. Quality control of raw data](#1-quality-control-of-raw-data)   
 &emsp;[1.1 Convert raw genotypes into PLINK format (ped and map files)](#11-convert-raw-genotypes-into-plink-format-ped-and-map-files)   
-&emsp;&emsp;[1.2.   Do a quality control to see if any SNP or individual need to be excluded from the final dataset due to high rate of missing data](#12-do-a-quality-control-to-see-if-any-snp-or-individual-need-to-be-excluded-from-the-final-dataset-due-to-high-rate-of-missing-data)   
+&emsp;&emsp;[1.2 Obtaining missing rate statistics](#12-obtaining-missing-rate-statistics)   
 &emsp;&emsp;[1.3    Remove loci with more than 10% missing rate using PLINK](#13-remove-loci-with-more-than-10%-missing-rate-using-plink)   
-[2. Plot genotypes using R](#2-plot-genotypes-using-r)   
-&emsp;&emsp;[2.1    Transform filtered data file from PLINK format to VCF format using PGDSpider](#21-transform-filtered-data-file-from-plink-format-to-vcf-format-using-pgdspider)   
-&emsp;&emsp;[2.2    Create separate VCF files for each SNP category (Shared W-E, Unique E, Unique CA, Unique FB) for all populations](#22-create-separate-vcf-files-for-each-snp-category-shared-w-e-unique-e-unique-ca-unique-fb-for-all-populations)   
+[2. Plot SNP genotypes using R](#2-plot-snp-genotypes-using-r)   
+&emsp;&emsp;[2.1    Transform final SNP dataset from PLINK to VCF format using PGDSpider](#21-transform-final-snp-dataset-from-plink-to-vcf-format-using-pgdspider)   
+&emsp;&emsp;[2.2    Create separate VCF files for each SNP category for all populations](#22-create-separate-vcf-files-for-each-snp-category-for-all-populations)   
 &emsp;&emsp;[2.3    Phase the SNP genotypes of each VCF file (one per SNP category) using BEAGLE](#23-phase-the-snp-genotypes-of-each-vcf-file-one-per-snp-category-using-beagle)   
 &emsp;&emsp;[2.4    Recode and extract phased genotypes from VCF files into 0,1,2 format](#24-recode-and-extract-phased-genotypes-from-vcf-files-into-012-format)   
-&emsp;&emsp;[2.5    Create input TXT files for R to plot a heat map for each scaffold for each SNP category](#25-create-input-txt-files-for-r-to-plot-a-heat-map-for-each-scaffold-for-each-snp-category)   
-&emsp;&emsp;[2.6    Plot heat maps for each scaffold and SNP category using R](#26-plot-heat-maps-for-each-scaffold-and-snp-category-using-r)   
-&emsp;&emsp;[2.7    Make a summary image of the heatmaps for each SNP category using Power Point](#27-make-a-summary-image-of-the-heatmaps-for-each-snp-category-using-power-point)   
+&emsp;&emsp;[2.5    Create input TXT files for R to make plots for each scaffold for each SNP category](#25-create-input-txt-files-for-r-to-make-plots-for-each-scaffold-for-each-snp-category)   
+&emsp;&emsp;[2.6    Make a plot for each scaffold and SNP category using R](#26-make-a-plot-for-each-scaffold-and-snp-category-using-r)   
+&emsp;&emsp;[2.7    Make a summary image of all the plots for each SNP category using Microsoft Power Point](#27-make-a-summary-image-of-all-the-plots-for-each-snp-category-using-microsoft-power-point)   
+&emsp;&emsp;[2.8 Final comments and recommendations](#28-final-comments-and-recommendations)   
 
 <!-- /MDTOC -->
 
