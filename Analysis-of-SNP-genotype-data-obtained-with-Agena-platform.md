@@ -32,7 +32,7 @@ These 115 SNPs correspond to 4 categories:
 - **Unique NW**: 35 SNPs showing highly significant allele frequency differences among autumn- and spring-spawning populations that are unique to herring from NW Atlantic.
 - **Unique FB**: 35 SNPs showing highly significant allele frequency differences among autumn- and spring-spawning populations that are unique to herring from Fortune Bay (NW Atlantic).
 
-> **Note: The "Unique FB" SNP set has been proven not to be informative. Thus, exclude this set from the analysis.**
+> **Note: The "Unique FB" SNP set has been proven not to be informative. Thus, please exclude this set from the analysis.**
 
 ## Software requirements
 Make sure these programs are installed/available in your computer:
