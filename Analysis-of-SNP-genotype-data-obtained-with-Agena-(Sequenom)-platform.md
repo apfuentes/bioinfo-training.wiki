@@ -1,19 +1,25 @@
+# Analysis of SNP genotype data obtained with Agena (Sequenom) platform
+
+> Written by Angela P. Fuentes-Pardo with input of S. Lamichhaney
+
+> Last update: September 11, 2017
+
 # Table of content
-<!-- MDTOC maxdepth:6 firsth1:0 numbering:0 flatten:1 bullets:0 updateOnSave:1 -->
+<!-- MDTOC maxdepth:6 firsth1:0 numbering:0 flatten:0 bullets:0 updateOnSave:1 -->
 
 [1. Quality control of raw data](#1-quality-control-of-raw-data)   
-[1.1    Convert raw genotypes into PLINK format (ped and map files)](#11-convert-raw-genotypes-into-plink-format-ped-and-map-files)   
-[1.2 Obtaining missing rate statistics](#12-obtaining-missing-rate-statistics)   
-[1.3    Remove loci with more than 10% missing rate using PLINK](#13-remove-loci-with-more-than-10%-missing-rate-using-plink)   
+&emsp;&emsp;[1-1    Convert raw genotypes into PLINK format (ped and map files)](#1-1-convert-raw-genotypes-into-plink-format-ped-and-map-files)   
+&emsp;&emsp;[1.2 Obtaining missing rate statistics](#12-obtaining-missing-rate-statistics)   
+&emsp;&emsp;[1.3    Remove loci with more than 10% missing rate using PLINK](#13-remove-loci-with-more-than-10%-missing-rate-using-plink)   
 [2. Plot SNP genotypes using R](#2-plot-snp-genotypes-using-r)   
-[2.1    Transform final SNP dataset from PLINK to VCF format using PGDSpider](#21-transform-final-snp-dataset-from-plink-to-vcf-format-using-pgdspider)   
-[2.2    Create separate VCF files for each SNP category for all populations](#22-create-separate-vcf-files-for-each-snp-category-for-all-populations)   
-[2.3    Phase the SNP genotypes of each VCF file (one per SNP category) using BEAGLE](#23-phase-the-snp-genotypes-of-each-vcf-file-one-per-snp-category-using-beagle)   
-[2.4    Recode and extract phased genotypes from VCF files into 0,1,2 format](#24-recode-and-extract-phased-genotypes-from-vcf-files-into-012-format)   
-[2.5    Create input TXT files for R to make plots for each scaffold for each SNP category](#25-create-input-txt-files-for-r-to-make-plots-for-each-scaffold-for-each-snp-category)   
-[2.6    Make a plot for each scaffold and SNP category using R](#26-make-a-plot-for-each-scaffold-and-snp-category-using-r)   
-[2.7    Make a summary image using Microsoft Power Point](#27-make-a-summary-image-using-microsoft-power-point)   
-[2.8 Final comments and recommendations](#28-final-comments-and-recommendations)   
+&emsp;&emsp;[2.1    Transform final SNP dataset from PLINK to VCF format using PGDSpider](#21-transform-final-snp-dataset-from-plink-to-vcf-format-using-pgdspider)   
+&emsp;&emsp;[2.2    Create separate VCF files for each SNP category for all populations](#22-create-separate-vcf-files-for-each-snp-category-for-all-populations)   
+&emsp;&emsp;[2.3    Phase the SNP genotypes of each VCF file (one per SNP category) using BEAGLE](#23-phase-the-snp-genotypes-of-each-vcf-file-one-per-snp-category-using-beagle)   
+&emsp;&emsp;[2.4    Recode and extract phased genotypes from VCF files into 0,1,2 format](#24-recode-and-extract-phased-genotypes-from-vcf-files-into-012-format)   
+&emsp;&emsp;[2.5    Create input TXT files for R to make plots for each scaffold for each SNP category](#25-create-input-txt-files-for-r-to-make-plots-for-each-scaffold-for-each-snp-category)   
+&emsp;&emsp;[2.6    Make a plot for each scaffold and SNP category using R](#26-make-a-plot-for-each-scaffold-and-snp-category-using-r)   
+&emsp;&emsp;[2.7    Make a summary image using Microsoft Power Point](#27-make-a-summary-image-using-microsoft-power-point)   
+&emsp;&emsp;[2.8 Final comments and recommendations](#28-final-comments-and-recommendations)   
 
 <!-- /MDTOC -->
 
@@ -25,7 +31,7 @@ Software requirements:
 
 > Make sure these programs are installed in advance
 
-### 1.1	Convert raw genotypes into PLINK format (ped and map files)
+#### 1-1	Convert raw genotypes into PLINK format (ped and map files)
 We will use the whole genome analysis toolset called [PLINK](http://zzz.bwh.harvard.edu/plink/) to obtain missing data summary statistics and remove individuals and loci with high missing rate. This quality control of the raw data is necessary to obtain a curated SNP dataset for posterior analyses.
 
 Genotypes directly obtained from the Agena platform come in the format "GT" for heterozygotes and "G" for homozygotes. We need to transform this format to the one required by PLINK, which is "G T" and "G G", respectively. For this, follow the next steps:
