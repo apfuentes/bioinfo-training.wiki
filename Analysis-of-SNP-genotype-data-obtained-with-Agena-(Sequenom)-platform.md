@@ -17,7 +17,7 @@
 
 <!-- /MDTOC -->
 
-## 1. Quality control of raw data [Back](Table-of-content)
+## 1. Quality control of raw data
 
 Software requirements:
 - [PLINK](http://zzz.bwh.harvard.edu/plink/), version 1.9
