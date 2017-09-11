@@ -1,3 +1,9 @@
+# Analysis of SNP genotype data obtained with Agena (Sequenom) platform
+
+> Written by Angela P. Fuentes-Pardo with input of S. Lamichhaney
+
+> Last update: September 11, 2017
+
 # Table of content
 <!-- MDTOC maxdepth:6 firsth1:0 numbering:0 flatten:0 bullets:0 updateOnSave:1 -->
 
@@ -12,7 +18,7 @@
 &emsp;&emsp;[2.4    Recode and extract phased genotypes from VCF files into 0,1,2 format](#24-recode-and-extract-phased-genotypes-from-vcf-files-into-012-format)   
 &emsp;&emsp;[2.5    Create input TXT files for R to make plots for each scaffold for each SNP category](#25-create-input-txt-files-for-r-to-make-plots-for-each-scaffold-for-each-snp-category)   
 &emsp;&emsp;[2.6    Make a plot for each scaffold and SNP category using R](#26-make-a-plot-for-each-scaffold-and-snp-category-using-r)   
-&emsp;&emsp;[2.7    Make a summary image of all the plots for each SNP category using Microsoft Power Point](#27-make-a-summary-image-of-all-the-plots-for-each-snp-category-using-microsoft-power-point)   
+&emsp;&emsp;[2.7    Make a summary image using Microsoft Power Point](#27-make-a-summary-image-using-microsoft-power-point)   
 &emsp;&emsp;[2.8 Final comments and recommendations](#28-final-comments-and-recommendations)   
 
 <!-- /MDTOC -->
@@ -548,7 +554,7 @@ More ideas to make nicer heatmaps can be found [here](http://www2.warwick.ac.uk/
 
 <br>
 
-#### 2.7	Make a summary image of all the plots for each SNP category using Microsoft Power Point
+#### 2.7	Make a summary image using Microsoft Power Point
 
 In a Power point, insert the plots of the scaffolds in each SNP category. I arranged them by geographical order from North to South (in the West) and South to North (in the East), and according to spawning time. Select all the images, right click and choose “Group”, then "Save as Image" (in PNG format).
 
