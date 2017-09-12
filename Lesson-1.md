@@ -1,4 +1,4 @@
-#### Lesson 1. Get familiarized with UNIX and working in the Terminal window
+## Lesson 1. Get familiarized with UNIX and working in the Terminal window
 First comes first, getting familiarized with the UNIX environment is key to advance in data analysis of genomic data as most tools lack of a graphical user interface, therefore they need to be run using the Terminal window (command line). The tutorials and materials listed next summarize the basic bash UNIX commands that you will commonly use while coding:
 
 
